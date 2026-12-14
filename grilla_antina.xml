@@ -513,8 +513,11 @@
   <programme start="20261213233000 -0300" stop="20261214000000 -0300" channel="canal.7">
     <title lang="es">En el camino</title>
   </programme>
-  <programme start="20261214000000 -0300" stop="20261214060000 -0300" channel="canal.7">
+  <programme start="20261214000000 -0300" stop="20261214050000 -0300" channel="canal.7">
     <title lang="es">Re despiertos</title>
+  </programme>
+  <programme start="20261214050000 -0300" stop="20261214060000 -0300" channel="canal.7">
+    <title lang="es">TTN</title>
   </programme>
   <programme start="20261214060000 -0300" stop="20261214100000 -0300" channel="canal.7">
     <title lang="es">TN de 6 a 10</title>
@@ -8488,7 +8491,7 @@
     <title lang="es">Holy Wheels</title>
   </programme>
   <programme start="20261214020000 -0300" stop="20261214023000 -0300" channel="canal.100">
-    <title lang="es">Viajero errante</title>
+    <title lang="es">La gaviota viajera</title>
   </programme>
   <programme start="20261214023000 -0300" stop="20261214060000 -0300" channel="canal.100">
     <title lang="es">Cambio de rasante</title>
@@ -8506,7 +8509,7 @@
     <title lang="es">Esloras</title>
   </programme>
   <programme start="20261214080000 -0300" stop="20261214120000 -0300" channel="canal.100">
-    <title lang="es">Dossier</title>
+    <title lang="es">Dossier, soluciones en postventa</title>
   </programme>
   <programme start="20261214120000 -0300" stop="20261214123000 -0300" channel="canal.100">
     <title lang="es">Grand Prix Insights</title>
@@ -8515,13 +8518,13 @@
     <title lang="es">Tu tren</title>
   </programme>
   <programme start="20261214130000 -0300" stop="20261214133000 -0300" channel="canal.100">
-    <title lang="es">A confirmar</title>
+    <title lang="es">TCR Wolrd Tour - Destacados</title>
   </programme>
   <programme start="20261214133000 -0300" stop="20261214140000 -0300" channel="canal.100">
-    <title lang="es">New Tune Up</title>
+    <title lang="es">Gente de fierro</title>
   </programme>
   <programme start="20261214140000 -0300" stop="20261214180000 -0300" channel="canal.100">
-    <title lang="es">Volando por TV</title>
+    <title lang="es">Classic Restos</title>
   </programme>
   <programme start="20261214180000 -0300" stop="20261214183000 -0300" channel="canal.100">
     <title lang="es">Motorbikes</title>
